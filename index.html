@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Cloud App — Student 24112257</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <style>
+    /* different colours / layout from original so it looks unique */
+    body { font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif; background: linear-gradient(135deg,#fef3e6,#fff7f9); color:#2b2b2b; margin:0; }
+    header { background:#ff7a18; color:#fff; padding:18px 28px; box-shadow:0 3px 8px rgba(0,0,0,0.08); }
+    h1 { margin:0; font-size:24px; letter-spacing:0.4px; }
+    main { padding:28px; max-width:900px; margin:36px auto; background:#ffffff; border-radius:10px; box-shadow:0 6px 18px rgba(0,0,0,0.06); }
+    .meta { color:#666; margin-top:6px; font-size:13px; }
+    .card { padding:16px; border-left:6px solid #ffd7b3; margin:16px 0; background:#fffaf3; border-radius:6px; }
+    .badge { display:inline-block; background:#1b7fbd; color:#fff; padding:6px 10px; border-radius:999px; font-weight:600; font-size:12px; }
+    footer { text-align:center; color:#888; font-size:13px; padding:18px; }
+    .small { font-size:13px; color:#444; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Cloud App Demo — Student 24112257</h1>
+    <div class="meta">Simple static page for Task 2 — NAT and HTTP test</div>
+  </header>
+
+  <main>
+    <div class="card">
+      <div class="badge">24112257</div>
+      <h2 style="margin-top:12px">Task 2 — Webserver Validation</h2>
+      <p class="small">This page is a minimal app used to validate NAT and HTTP reachability from Mininet hosts.</p>
+      <ul>
+        <li>Student ID: <strong>24112257</strong></li>
+        <li>Assignment: Task 2 — NAT + HTTP</li>
+        <li>Test: `curl http://<render-url>` from Mininet host</li>
+      </ul>
+    </div>
+
+    <section>
+      <h3>Instructions</h3>
+      <ol>
+        <li>Run the Mininet script (provided as `task2_client.py`).</li>
+        <li>From the Mininet host terminal: <code>curl http://&lt;your-app-url&gt;</code>.</li>
+        <li>Take screenshots of successful HTTP response and Mininet CLI outputs.</li>
+      </ol>
+    </section>
+
+    <section style="margin-top:18px">
+      <h3>Sample Response</h3>
+      <pre style="background:#f2f6fb;padding:12px;border-radius:6px;color:#1b1b1b">
+Hello from cloud app — Student 24112257
+This page confirms NAT + HTTP connectivity for the Mininet exercise.
+      </pre>
+    </section>
+  </main>
+
+  <footer>
+    Built for 7COM1076 — Cloud Connectivity Lab
+  </footer>
+</body>
+</html>
+
